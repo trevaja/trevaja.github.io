@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费看操毛 | 操毛运动生活指南 · 城市操毛体验品牌</title>
+<meta name="description" content="免费看操毛——操毛运动生活指南，提供免费开放的操毛训练课程、操毛达人故事与操毛装备测评，带你了解操毛这项城市轻运动。">
+<meta name="keywords" content="免费看操毛,操毛,操毛运动,操毛训练,操毛课程">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.caomao-example.com/">
+<style>
+:root{
+  --brand:#0f6e64;
+  --brand-deep:#0a4f48;
+  --brand-light:#e3f3f0;
+  --accent:#e0803a;
+  --accent-light:#fdf0e4;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d5e3e0;
+  --bg:#f7fbfa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,110,100,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+section{padding:72px 0}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,3.2vw,2.2rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.08rem,2vw,1.3rem);color:var(--ink)}
+p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;font-weight:700;
+  color:var(--brand);background:var(--brand-light);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.text-center{text-align:center}
+.lead{max-width:760px;margin:.8rem auto 0;font-size:1.02rem}
+
+/* ---------- Header ---------- */
+header.site-head{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.16rem;color:var(--brand-deep);white-space:nowrap}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.92rem;font-weight:900;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.42rem .8rem;border-radius:8px;font-size:.93rem;
+  color:var(--ink-soft);font-weight:600;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.35rem;line-height:1;padding:.45rem .7rem;border-radius:10px;cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;
+    box-shadow:0 12px 24px rgba(10,79,72,.10);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;margin-left:0}
+  nav.main-nav a{padding:.65rem .7rem;font-size:1rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand) 55%,#14958a 100%);
+  color:#fff;padding:88px 0 76px;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(224,128,58,.35),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);color:#fff;margin:.4rem 0 1rem}
+.hero .kicker{color:#b8efe8;font-size:.85rem;letter-spacing:.2em;font-weight:700}
+.hero p{color:#d9f3ef;max-width:38em;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s;
+}
+.btn-primary{background:var(--accent);color:#3a1c05;box-shadow:0 6px 18px rgba(224,128,58,.35)}
+.btn-primary:hover{background:#f09550;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 44px rgba(4,40,36,.42);border:1px solid rgba(255,255,255,.22)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#b8efe8}
+@media (max-width:860px){
+  .hero{padding:56px 0 52px}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1;max-width:520px}
+  section{padding:52px 0}
+}
+
+/* ---------- Cards / grids ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:680px){
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#a9d2cb}
+.card-body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin-bottom:.1rem}
+.card-body p{font-size:.93rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.2rem}
+.tag{
+  font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-deep);
+}
+.tag.warm{background:var(--accent-light);color:#8a4a11}
+.meta{font-size:.8rem;color:#7b8f8c;margin-top:auto;padding-top:.55rem;border-top:1px dashed var(--line)}
+
+/* ---------- Course filters ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin:1.6rem 0 2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  font-size:.88rem;font-weight:600;padding:.45rem 1.05rem;border-radius:999px;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(15,110,100,.28)}
+.search-row{display:flex;gap:.6rem;max-width:520px;margin:0 auto 1rem}
+.search-row input{
+  flex:1;min-width:0;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,110,100,.14)}
+.no-result{display:none;text-align:center;padding:2.2rem 1rem;color:var(--ink-soft);font-weight:600}
+.no-result.show{display:block}
+
+/* ---------- Stories ---------- */
+.story{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;display:flex;flex-direction:column;gap:.8rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.story:hover{box-shadow:var(--shadow);border-color:#a9d2cb}
+.story-head{display:flex;gap:.9rem;align-items:center}
+.avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--brand-light)}
+.story-head strong{display:block;color:var(--ink)}
+.story-head span{font-size:.82rem;color:#7b8f8c}
+.quote{font-size:.96rem;color:var(--ink-soft);border-left:3px solid var(--accent);padding-left:.9rem}
+.story-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.8rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;font-weight:600;
+  background:#f2f8f7;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.36rem .8rem;border-radius:999px;cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-light);border-color:var(--accent);color:#8a4a11}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+.act.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ---------- Guide / Values ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:1.6rem}}
+.figure-card{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.list-check{list-style:none;display:grid;gap:.85rem;margin-top:1.2rem}
+.list-check li{position:relative;padding-left:1.9rem;color:var(--ink-soft);font-size:.97rem}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.3rem;height:1.3rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.76rem;font-weight:900;display:grid;place-items:center;
+}
+.stat-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:2.2rem 1.6rem;text-align:center;
+}
+.stat-band .grid-4{gap:1.6rem}
+.stat-band strong{display:block;font-size:clamp(1.5rem,3.6vw,2.2rem);color:#fff}
+.stat-band span{font-size:.83rem;color:#b8efe8}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:820px;margin:2rem auto 0;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:#f2f8f7}
+.faq-q .sign{color:var(--brand);font-size:1.25rem;transition:transform .2s;flex:none}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;font-size:.93rem}
+
+/* ---------- Newsletter / CTA ---------- */
+.cta-box{
+  background:var(--accent-light);border:1px solid #f2d6bb;border-radius:20px;
+  padding:2.4rem 1.8rem;text-align:center;
+}
+.cta-box form{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.3rem}
+.cta-box input{
+  flex:1 1 260px;max-width:340px;padding:.75rem 1.1rem;border:1px solid #e5c7a9;
+  border-radius:999px;font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.cta-box input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(224,128,58,.22)}
+.form-note{margin-top:.9rem;font-size:.86rem;color:#8a4a11;font-weight:600;min-height:1.4em}
+
+/* ---------- Footer ---------- */
+footer.site-foot{background:#0a2f2b;color:#cfe6e2;padding:56px 0 28px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer ul{list-style:none;display:grid;gap:.5rem}
+footer a{color:#a9d2cb;font-size:.9rem}
+footer a:hover{color:#fff}
+footer p{color:#9dbfba;font-size:.88rem}
+.foot-bottom{margin-top:2.4rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem;color:#88aba6}
+
+/* ---------- Toast + back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0a2f2b;color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,110,100,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="操毛运动生活指南 首页">
+      <span class="logo-mark" aria-hidden="true">操</span>
+      操毛运动社
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于操毛</a></li>
+        <li><a href="#courses">免费课程</a></li>
+        <li><a href="#stories">操毛故事</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">OPEN · FREE · TOGETHER</p>
+        <h1 id="hero-title">免费看操毛</h1>
+        <p>操毛是一项讲究节奏与配合的城市轻运动：手腕发力、脚步轻移、呼吸稳定，三五人便能玩得尽兴。我们把操毛的入门课程、训练方法、装备心得全部免费开放，让每一位想尝试的人都能免费看操毛、学操毛、加入操毛。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">免费观看操毛课程</a>
+          <a class="btn btn-ghost" href="#guide">了解操毛入门</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>免费操毛课程</span></div>
+          <div><strong>38</strong><span>合作操毛场地</span></div>
+          <div><strong>2.6万</strong><span>操毛练习者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="清晨城市公园里进行操毛练习的年轻人" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="text-center reveal">
+        <span class="eyebrow">关于操毛</span>
+        <h2 id="about-title">操毛不是竞技，是一种可以长期坚持的生活方式</h2>
+        <p class="lead">操毛起源于社区广场的日常锻炼，讲究"手上有活、脚下有根、心里有数"。它不追求极限对抗，更看重动作之间的默契与呼吸节奏。操毛这项运动门槛低、场地灵活，一块平整地面、一条短绳、两个伙伴，就能开始一场畅快的操毛练习。</p>
+      </div>
+
+      <div class="grid-3" style="margin-top:2.6rem">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="操毛基础手部动作训练现场" width="700" height="470" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">入门友好</span></div>
+            <h3>手上有活：操毛的核心动作</h3>
+            <p>操毛的关键在于手腕与肩背的联动。通过小幅摆动与节奏控制，练习者可以在不伤膝盖的前提下完成完整的有氧循环，非常适合久坐人群作为日常运动补充。</p>
+            <span class="meta">训练时长 20–35 分钟｜零器械亦可</span>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="操毛练习者在社区空地进行节奏训练" width="700" height="470" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">节奏训练</span></div>
+            <h3>脚下有根：操毛的步法要领</h3>
+            <p>操毛的步法强调小步快移与重心下沉。初学者常犯的错误是上身用力过猛，而忽略了脚下的支撑。掌握节奏之后，操毛动作会变得轻盈许多。</p>
+            <span class="meta">适合人群：初学者｜入门第 1–4 周</span>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=700&q=70" alt="操毛小组在傍晚一起练习配合动作" width="700" height="470" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag warm">社群项目</span></div>
+            <h3>心里有数：操毛的配合默契</h3>
+            <p>操毛最有魅力的部分是多人配合。两到四人的小组里，队友之间的眼神与呼吸会自然对齐，操毛因此也成了一种低压力的社交方式。</p>
+            <span class="meta">社群活动：每周六傍晚｜免费参与</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" style="background:#eef7f5" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="text-center reveal">
+        <span class="eyebrow">免费课程</span>
+        <h2 id="courses-title">免费看操毛：按难度挑选你的操毛课程</h2>
+        <p class="lead">所有操毛课程均可免费观看。你可以按难度筛选，也能直接搜索想学的操毛动作名称，找到最适合自己的一节课。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="操毛课程难度筛选">
+        <button class="chip active" data-level="all">全部课程</button>
+        <button class="chip" data-level="入门">入门</button>
+        <button class="chip" data-level="进阶">进阶</button>
+        <button class="chip" data-level="综合">综合</button>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="courseSearch" placeholder="搜索操毛课程，如：手腕、呼吸、双人" aria-label="搜索操毛课程">
+      </div>
+
+      <div class="grid-3" id="courseGrid">
+
+        <article class="card course-card" data-level="入门" data-title="操毛第一课：认识手腕发力" >
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">入门</span><span class="tag warm">免费</span></div>
+            <h3>操毛第一课：认识手腕发力</h3>
+            <p>从最基础的手腕摆动开始，建立操毛的正确发力感。课程含 6 个分解动作与 3 组节奏练习，帮助你在一周内找到操毛的顺手感觉。</p>
+            <span class="meta">时长 22 分钟｜讲师：林归禾</span>
+          </div>
+        </article>
+
+        <article class="card course-card" data-level="入门" data-title="操毛呼吸法：三步找到节奏">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">入门</span><span class="tag warm">免费</span></div>
+            <h3>操毛呼吸法：三步找到节奏</h3>
+            <p>操毛练得顺不顺，呼吸占一半。这节课拆解"吸两拍、呼两拍"的方法，让操毛动作与呼吸自然咬合，减少中途喘不上气的情况。</p>
+            <span class="meta">时长 18 分钟｜讲师：周莘</span>
+          </div>
+        </article>
+
+        <article class="card course-card" data-level="进阶" data-title="双人操毛配合：眼神与同步">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">进阶</span><span class="tag warm">免费</span></div>
+            <h3>双人操毛配合：眼神与同步</h3>
+            <p>两人操毛最常见的失败是抢拍。本课用五个同步练习建立队友之间的默契，适合已经掌握单人基础动作的操毛练习者。</p>
+            <span class="meta">时长 31 分钟｜讲师：陈楷</span>
+          </div>
+        </article>
+
+        <article class="card course-card" data-level="进阶" data-title="操毛步法进阶：小步快移训练">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">进阶</span><span class="tag warm">免费</span></div>
+            <h3>操毛步法进阶：小步快移训练</h3>
+            <p>脚下的稳，决定操毛动作的上限。课程围绕重心转移与脚步落点展开，配套两组 8 分钟间歇训练，强化操毛下半身支撑。</p>
+            <span class="meta">时长 27 分钟｜讲师：林归禾</span>
+          </div>
+        </article>
+
+        <article class="card course-card" data-level="综合" data-title="操毛全身循环：25分钟完整练">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">综合</span><span class="tag warm">免费</span></div>
+            <h3>操毛全身循环：25 分钟完整练</h3>
+            <p>一节完整的操毛跟练课，从热身、主训到拉伸一气呵成。适合有一定基础的操毛爱好者作为日常固定练习。</p>
+            <span class="meta">时长 25 分钟｜讲师：周莘</span>
+          </div>
+        </article>
+
+        <article class="card course-card" data-level="综合" data-title="操毛与器械：短绳和小沙袋">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">综合</span><span class="tag warm">免费</span></div>
+            <h3>操毛与器械：短绳和小沙袋</h3>
+            <p>操毛不必依赖器械，但合适的短绳与小沙袋能让训练更有层次。课程讲解器械的选用原则与安全边界，避免练出代偿动作。</p>
+            <span class="meta">时长 34 分钟｜讲师：陈楷</span>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的操毛课程，换个关键词试试，例如"呼吸""步法""双人"。</p>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="text-center reveal">
+        <span class="eyebrow">操毛故事</span>
+        <h2 id="stories-title">他们因为操毛，重新喜欢上运动</h2>
+        <p class="lead">操毛练习者的真实讲述。每一个喜欢操毛的人，都有一段从笨拙到熟练的过程。</p>
+      </div>
+
+      <div class="grid-2" style="margin-top:2.4rem">
+
+        <article class="story reveal">
+          <div class="story-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="操毛练习者苏晚的头像照片" width="120" height="120" loading="lazy">
+            <div>
+              <strong>苏晚 · 产品经理</strong>
+              <span>操毛练习 14 个月</span>
+            </div>
+          </div>
+          <p class="quote">"我以前很抗拒运动，觉得又累又枯燥。操毛让我第一次感受到运动也可以有节奏感，跟着课程免费看操毛视频，两周就上手了。"</p>
+          <p>苏晚把每天的操毛练习安排在午休后十五分钟，动作不大，但整个人会清醒很多。她现在还拉着同事一起在楼下空地做双人操毛。</p>
+          <div class="story-actions">
+            <button class="act like-btn" data-count="128" aria-pressed="false">♡ 喜欢 <span class="num">128</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="https://www.caomao-example.com/#stories">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="story reveal">
+          <div class="story-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="操毛社群组织者陈楷的头像照片" width="120" height="120" loading="lazy">
+            <div>
+              <strong>陈楷 · 操毛社群组织者</strong>
+              <span>操毛练习 3 年</span>
+            </div>
+          </div>
+          <p class="quote">"操毛最打动我的是它不设门槛。六十岁的阿姨和二十岁的学生能一起练，而且都能在操毛里找到自己的节奏。"</p>
+          <p>陈楷负责每周六傍晚的操毛公开课，他坚持所有操毛课程免费开放，也整理了一份新手操毛装备清单，减少大家走弯路。</p>
+          <div class="story-actions">
+            <button class="act like-btn" data-count="96" aria-pressed="false">♡ 喜欢 <span class="num">96</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="https://www.caomao-example.com/#stories">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="story reveal">
+          <div class="story-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=70" alt="操毛练习者林归禾的头像照片" width="120" height="120" loading="lazy">
+            <div>
+              <strong>林归禾 · 操毛课程讲师</strong>
+              <span>操毛练习 5 年</span>
+            </div>
+          </div>
+          <p class="quote">"很多人第一次看操毛视频会觉得简单，真正练起来才知道手腕和呼吸的配合有多讲究。"</p>
+          <p>林归禾把操毛拆成"手、脚、气"三个模块分别教学，她认为操毛的进步不是靠蛮练，而是靠每一次动作的自我校准。</p>
+          <div class="story-actions">
+            <button class="act like-btn" data-count="211" aria-pressed="false">♡ 喜欢 <span class="num">211</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="https://www.caomao-example.com/#stories">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="story reveal">
+          <div class="story-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="操毛入门学员周莘的头像照片" width="120" height="120" loading="lazy">
+            <div>
+              <strong>周莘 · 操毛入门学员</strong>
+              <span>操毛练习 4 个月</span>
+            </div>
+          </div>
+          <p class="quote">"免费看操毛这件事真的很难得。我在家跟着课程练，不用报班也能把基础动作学明白。"</p>
+          <p>周莘习惯把操毛课程下载后反复看慢动作讲解，她的经验是：先固定一个动作练三天，再往下学，操毛的手感会比贪快更牢。</p>
+          <div class="story-actions">
+            <button class="act like-btn" data-count="74" aria-pressed="false">♡ 喜欢 <span class="num">74</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="https://www.caomao-example.com/#stories">⧉ 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" style="background:#eef7f5" aria-labelledby="guide-title">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">入门指南</span>
+        <h2 id="guide-title">操毛入门，先弄明白这三件事</h2>
+        <p>操毛看起来随意，其实有清晰的练习路径。理清动作原理、训练频率与场地选择，操毛的进步会稳妥很多。</p>
+        <ul class="list-check">
+          <li><strong>动作优先于时长：</strong>操毛练习前两周，每次 15 分钟即可，把每个分解动作做标准，比硬撑四十分钟更有价值。</li>
+          <li><strong>频率稳定胜过强度：</strong>操毛适合隔天一次、每周三到四次，身体恢复期配合简单的肩背放松。</li>
+          <li><strong>场地选择要平坦：</strong>操毛对地面要求不高，但需避开车流、湿滑与碎石区域，社区空地、公园硬质广场都是好选择。</li>
+          <li><strong>装备从简：</strong>一双合脚的运动鞋、一条毛巾、一瓶水，就足够开始你的操毛练习。</li>
+        </ul>
+      </div>
+      <figure class="figure-card reveal">
+        <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=900&q=70" alt="操毛练习者在公园空地做入门动作分解练习" width="900" height="700" loading="lazy">
+      </figure>
+    </div>
+
+    <div class="wrap" style="margin-top:2.8rem">
+      <div class="stat-band reveal">
+        <div class="grid-4">
+          <div><strong>15 min</strong><span>操毛单次入门时长</span></div>
+          <div><strong>3 次</strong><span>每周操毛建议频次</span></div>
+          <div><strong>0 元</strong><span>操毛课程观看费用</span></div>
+          <div><strong>1 块</strong><span>操毛所需平地面积约</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values / Editor picks -->
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="text-center reveal">
+        <span class="eyebrow">操毛观察</span>
+        <h2 id="picks-title">操毛练习里，最容易被忽略的四个细节</h2>
+        <p class="lead">从数百份操毛课程反馈中整理出的高频问题，帮你少走弯路。</p>
+      </div>
+      <div class="grid-4" style="margin-top:2.4rem">
+        <article class="card reveal">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">手部</span></div>
+            <h3>手腕发力别用蛮力</h3>
+            <p>操毛的手腕动作应当是小幅、连续、有弹性的。用力过猛容易造成前臂酸胀，动作也会变得僵硬。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">呼吸</span></div>
+            <h3>呼吸跟着节奏走</h3>
+            <p>很多操毛初学者会无意识憋气。把呼吸与动作节拍绑定，操毛的连贯度会明显提升。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag warm">步法</span></div>
+            <h3>重心不要飘</h3>
+            <p>操毛的步法讲究落地沉稳。膝盖微屈、脚掌贴地，重心稳定后再追求速度。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag warm">恢复</span></div>
+            <h3>练完要松肩背</h3>
+            <p>操毛主要动用上肢，练后花三分钟放松肩颈与上背，有助于第二天保持顺畅的操毛状态。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#eef7f5" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="text-center reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于免费看操毛，你可能想问</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费看操毛需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。所有操毛基础课程都可以直接观看。若你想收藏课程、记录操毛练习进度，再注册账号即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">操毛适合零基础的人吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>非常适合。操毛入门课程从手腕动作讲起，动作幅度小、强度可控，零基础练习者按课程顺序跟练即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">操毛课程会一直免费吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们坚持操毛基础内容长期免费开放。部分线下操毛工作坊会收取场地成本，但线上的操毛课程不设付费门槛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天练操毛会不会过量？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议隔天练习一次。操毛虽属轻运动，但上肢动作重复较多，给身体留出恢复时间更利于长期坚持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入线下操毛社群？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在页面底部留下邮箱即可收到每周操毛活动通知，包括时间、场地与当次操毛主题。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <span class="eyebrow">加入我们</span>
+        <h2 id="join-title">每周收到操毛活动与课程更新</h2>
+        <p>留下邮箱，我们会在每周四发送操毛新课提醒与周末操毛社群活动信息。内容克制，只与操毛相关。</p>
+        <form id="joinForm" novalidate>
+          <input type="email" id="joinEmail" placeholder="请输入你的邮箱" aria-label="输入邮箱订阅操毛活动通知" required>
+          <button class="btn btn-primary" type="submit">订阅操毛资讯</button>
+        </form>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>操毛运动社</h4>
+        <p>一个把操毛练成日常的品牌社群。我们相信免费看操毛、一起练操毛，能让更多人重新喜欢上运动这件事。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">关于操毛</a></li>
+          <li><a href="#courses">免费操毛课程</a></li>
+          <li><a href="#stories">操毛故事</a></li>
+          <li><a href="#guide">操毛入门指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>操毛关键词</h4>
+        <ul>
+          <li><a href="#courses">操毛基础动作</a></li>
+          <li><a href="#guide">操毛呼吸节奏</a></li>
+          <li><a href="#guide">操毛步法要领</a></li>
+          <li><a href="#faq">操毛常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#join">订阅操毛资讯</a></li>
+          <li><a href="#join">参与操毛社群</a></li>
+          <li><a href="#courses">课程内容建议</a></li>
+        </ul>
+        <p style="margin-top:.8rem">服务时间：周一至周日 9:00–21:00</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 操毛运动社 · 免费看操毛内容平台</span>
+      <span>本站操毛内容均为运动生活分享，练习请量力而行</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "操毛运动社",
+  "alternateName": "免费看操毛",
+  "url": "https://www.caomao-example.com/",
+  "description": "免费看操毛，提供操毛基础课程、操毛训练方法与操毛社群活动的运动生活指南。",
+  "foundingDate": "2022",
+  "areaServed": "CN",
+  "knowsAbout": ["操毛", "操毛运动", "操毛训练", "操毛入门"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费看操毛 · 操毛运动社",
+  "url": "https://www.caomao-example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.caomao-example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "免费看操毛需要注册账号吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要，操毛基础课程可直接观看，收藏与记录进度时才需要注册。"}},
+    {"@type": "Question", "name": "操毛适合零基础的人吗？", "acceptedAnswer": {"@type": "Answer", "text": "适合，操毛入门课程从手腕动作讲起，强度可控。"}},
+    {"@type": "Question", "name": "操毛课程会一直免费吗？", "acceptedAnswer": {"@type": "Answer", "text": "操毛线上基础课程长期免费开放。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Course filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.course-card'));
+  var searchInput = document.getElementById('courseSearch');
+  var noResult = document.getElementById('noResult');
+  var currentLevel = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var levelOk = currentLevel === 'all' || card.getAttribute('data-level') === currentLevel;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var searchOk = q === '' || text.indexOf(q) !== -1;
+      var show = levelOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentLevel = chip.getAttribute('data-level');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- Like / save / copy ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      count = liked ? count + 1 : count;
+      btn.setAttribute('data-count', count);
+      numEl.textContent = count;
+      if(liked) showToast('已记录你的喜欢，感谢支持操毛课程');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这篇操毛故事' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-copy') || window.location.href;
+      function done(){
+        btn.classList.add('active');
+        showToast('操毛故事链接已复制');
+        setTimeout(function(){ btn.classList.remove('active'); }, 1600);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Subscribe form ---------- */
+  var form = document.getElementById('joinForm');
+  var email = document.getElementById('joinEmail');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      note.textContent = '请填写有效的邮箱地址，我们会发送操毛活动通知。';
+      note.style.color = '#a3320f';
+      email.focus();
+      return;
+    }
+    note.textContent = '订阅成功，下周四你将收到最新的操毛课程与活动信息。';
+    note.style.color = '#0a5a51';
+    showToast('订阅成功，感谢关注操毛运动社');
+    email.value = '';
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+})();
+</script>
+</body>
+        </html>
